@@ -3,6 +3,10 @@
 ## Project Overview
 Developed as part of a Data Analytics training course, this interactive Power BI executive dashboard examines 2021 sales performance and profitability. It uses DAX calculations to transform sales and cost data into business performance indicators and support data-driven decision-making.
 
+## Dashboard Preview
+
+![2021 Sales and Profitability Dashboard](Screenshot%202026-11-27%20173513.png)
+
 ## Key Performance Indicators
 - Total Sales
 - Total Cost
