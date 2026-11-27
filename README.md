@@ -1,25 +1,26 @@
 # Sales & Profitability Analysis | Power BI
 
-## Project overview
-An interactive executive dashboard for analyzing 2021 sales performance and profitability across products, geographic regions and sales teams.
+## Project Overview
+Developed as part of a Data Analytics training course, this interactive Power BI executive dashboard examines 2021 sales performance and profitability. It uses DAX calculations to transform sales and cost data into business performance indicators and support data-driven decision-making.
 
-## Key performance indicators
+## Key Performance Indicators
 - Total Sales
 - Total Cost
 - Total Profit
-- Profit %
+- Profit Percentage
 - Profit Margin
 
-## Dashboard features
-- Salesperson performance table
-- Profit analysis by geography
-- Sales analysis by product
-- Interactive filters for team, salesperson, product and geography
+## Business Analysis
+- **Product performance:** Compare total sales across products and identify top-performing items.
+- **Geographic profitability:** Explore how profits are distributed across markets, including the USA, UK, India, Australia, New Zealand and Canada.
+- **Salesperson performance:** Compare profit, profit percentage and profit margin across sales representatives.
+- **Interactive exploration:** Filter the report by team, salesperson, product and geography.
 
-## Tools and skills
-Power BI Desktop, DAX measures, financial KPI reporting, business intelligence and interactive data visualization.
+## Tools & Skills
+Power BI Desktop, DAX calculations, financial KPI reporting, sales analysis, profitability analysis and interactive dashboard design.
 
-## Project publication
-[Original LinkedIn post](https://www.linkedin.com/posts/gelarehkabiri_powerbi-dataabranalytics-dax-activity-7193792807474483201-MDy8)
+## Project File
+[Sales_Report.pbix](Sales_Report.pbix) — open in Power BI Desktop to explore the interactive report.
 
-The dashboard is designed to support executive reporting and exploration of sales and profitability drivers.
+## Original Publication
+[LinkedIn project post](https://www.linkedin.com/posts/gelarehkabiri_powerbi-dataabranalytics-dax-activity-7193792807474483201-MDy8)
